@@ -1,10 +1,6 @@
-## 你好，我是 Solost475 👋
+## [codex-async](https://github.com/Solost475/codex-async)
 
-我给 Codex 写工具，也在这里分享读论文和练习 PyTorch 的方法。
-
-### 测试跑完，还得我说「继续」？
-
-我写了 **[codex-async](https://github.com/Solost475/codex-async)**，让 Codex 在后台跑构建、测试和训练。任务一结束，结果就会回到原对话，Codex 自动接着做下一步。
+让 Codex 在后台运行构建、测试和训练。任务结束后，结果自动回到原对话，Codex 继续执行下一步。
 
 [安装](https://github.com/Solost475/codex-async#安装) · [快速上手](https://github.com/Solost475/codex-async#快速上手) · [English docs](https://github.com/Solost475/codex-async/blob/main/README.en.md)
 
