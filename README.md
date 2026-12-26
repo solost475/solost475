@@ -4,6 +4,12 @@
 
 [安装](https://github.com/Solost475/codex-async#安装) · [快速上手](https://github.com/Solost475/codex-async#快速上手) · [English docs](https://github.com/Solost475/codex-async/blob/main/README.en.md)
 
+## [rl-posttraining-lab](https://github.com/Solost475/rl-posttraining-lab)
+
+在单张 RTX 5070 Ti（16 GB）上，用原生 PyTorch 对比 SFT、DPO、GRPO、PPO 等方法对 Qwen2.5-0.5B-Instruct 数学推理能力的影响。
+
+[GSM8K 与 MATH-500 成绩](https://github.com/Solost475/rl-posttraining-lab#历史三基准成绩单) · [奖励模型实验](https://github.com/Solost475/rl-posttraining-lab#e7奖励模型能否选出正确答案) · [复现步骤](https://github.com/Solost475/rl-posttraining-lab#快速开始与复现命令)
+
 ### 其他项目
 
 - **[read-research-paper](https://github.com/Solost475/read-research-paper-skill/blob/main/README.zh-CN.md)** 用三遍阅读法拆解论文，把关键结论对应到原文里的图表、公式和实验。
